@@ -27,6 +27,28 @@ This page is an archive for papers reviewed by members of the Network Science La
 ***
 ### 2026
 ***
+#### Nov 30th, 2026
+{:.no_toc}
+
+<details markdown="1">
+  <summary>N.H. Eom, Review on "OPTFM : A Scalable Multi-View Graph Transformer for Hierarchical Pre-Training in Combinatorial Optimization", NeurIPS 2025</summary>
+  <p align="center"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vShLDQQLLJUvOwhQVhGfuypL7d8j0xOyYmO4WkMe6lQHYST2bhRqwgE0H1lbVbAnA/pubembed?start=false&loop=false&delayms=3000" width="90%" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"
+style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe></p>
+</details>
+
+<details markdown="1">
+  <summary>W.L. Kim, Review on "Where Graph Meets Heterogeneity: Multi-View Collaborative Graph Experts", NeurIPS 2025</summary>
+  <p align="center"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vR2zckfhEOY5HytdBmNtAgI_CW7VE5aH8bIdvg40ec1aM4NgjiZ0NpcmjSEWs86jg/pubembed?start=false&loop=false&delayms=3000" width="90%" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"
+style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe></p>
+</details>
+
+<details markdown="1">
+  <summary>Y.E. Choi, Review on "Holistic Molecular Representation Learning via Multi-view Fragmentation", TMLR 2024</summary>
+  <p align="center"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQ07p3jtSRFGFXV2TISeoya6FlKuZAAjOazmA4gAO2LBDjmAxRXoOHjJMY0JQ0s-g/pubembed?start=false&loop=false&delayms=3000" width="90%" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"
+style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe></p>
+</details>
+
+***
 #### Nov 23rd, 2026
 {:.no_toc}
 
