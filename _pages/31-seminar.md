@@ -26,6 +26,21 @@ This page is an archive for papers reviewed by members of the Network Science La
 
 ***
 ### 2026
+#### Dec 07th, 2026
+{:.no_toc}
+
+<details markdown="1">
+  <summary>T.B.T. Do, Review on "Multiview Temporal Graph Clustering", IEEE Transactions on Neural Networks and Learning Systems 2025</summary>
+  <p align="center"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTeYr_JnWJeChVJkaxXZxbumk-Imv9pcMHstcdag1Uqmw9nCyYwfncsSeAHFe5EHg/pubembed?start=false&loop=false&delayms=3000" width="90%" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"
+style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe></p>
+</details>
+
+<details markdown="1">
+  <summary>H.T. Ho, Review on "Beyond Redundancy: Information-aware Unsupervised Multiplex Graph Structure Learning", NeurIPS 2024</summary>
+  <p align="center"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTD1aDd9OvH3I4rvdPEKyvpmrB0dowg-4zVgRbNE-Qc25MryqdlJ3Qernhd7RPHfQ/pubembed?start=false&loop=false&delayms=3000" width="90%" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"
+style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe></p>
+</details>
+
 ***
 #### Nov 30th, 2026
 {:.no_toc}
