@@ -221,6 +221,7 @@ This page includes additional research outputs beyond conventional academic publ
 ***
 
 * O-Joun Lee: 2026 Operation of Korea Construction Standards Center - Research on the Development of Digital Construction Standards (2026년 국가건설기준센터 운영 - 디지털 건설기준 개발연구), Korea Institute of Civil Engineering and Building Technology (KICT; 한국건설기술연구원), Goyang, Korea, 05/2026 -- 12/2026
+  * _Project Demo_: [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%231-red?style=flat-square&logo=YouTube)](https://youtu.be/3_uF469da60) [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%232-red?style=flat-square&logo=YouTube)](https://youtu.be/_pZY17J5dSI) [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%233-red?style=flat-square&logo=YouTube)](https://youtu.be/PyFB3UOOgK0) [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%234-red?style=flat-square&logo=YouTube)](https://youtu.be/bfW-5NZxXr4)
 
 * O-Joun Lee: Writing a commissioned technical article on adversarial vulnerabilities in object‑recognition models for autonomous driving (자율주행차의 인식취약점 검증 방안에 관한 연구 동향조사), Telecommunications Technology Association (TTA; 한국정보통신기술협회), Seongnam, Korea, 08/2025 -- 09/2025
 
