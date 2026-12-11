@@ -22,8 +22,12 @@ This page includes only our international publications. For domestic publication
 
 ***
 
-* Daehun Kim, Hyeon-Ju Jeon, Badrinathan Sridharan, Hye Yun Jeong, Won-Kyo Jung, O-Joun Lee†, Hae Gyun Lim†: Ultrasound and deep learning integration for automated real-time red tide monitoring. Sensors and Actuators, A: Physical 12/2026. (To Appear) (†: Co-correspondence)
+* Daehun Kim, Hyeon-Ju Jeon, Badrinathan Sridharan, Hye Yun Jeong, Won-Kyo Jung, O-Joun Lee†, Hae Gyun Lim†: Ultrasound and deep learning integration for automated real-time red tide monitoring. Sensors and Actuators, A: Physical 02/2027; 414: 118921. (†: Co-correspondence) DOI:[10.1016/j.sna.2026.118921](https://doi.org/10.1016/j.sna.2026.118921)
 [![Link](https://img.shields.io/badge/IF%205.1%20--%20JCR%202025%20Top%2017.9%25-0C2E86?style=flat-square)](https://www.sciencedirect.com/journal/sensors-and-actuators-a-physical)
+<div style="display: flex; align-items: center; gap: 10px; margin-left: 1em; margin-top: -10px; margin-bottom: 15px; align-items: center;">
+<span class="__dimensions_badge_embed__" data-doi="10.1016/j.sna.2026.118921" data-style="small_rectangle"></span>
+<div class="scite-badge" data-doi="10.1016/j.sna.2026.118921" data-layout="horizontal" data-show-zero="true" data-small="true" data-show-labels="false" data-tally-show="true" data-tooltip-placement="right"></div>
+</div>
 
 * Minsun Cho, Taeheon Lee, Jinwoo Jung, Wolfgang Goes, Ahmed Nejim, O-Joun Lee†, Sungyeop Jung†: Data-Driven Autocalibration of a Dynamic Compact Model for Resistive Switching Memories. Advanced Functional Materials 11/2026; e80108. (To Appear) (†: Co-correspondence) DOI:[10.1002/adfm.80108](https://doi.org/10.1002/adfm.80108)
 [![Link](https://img.shields.io/badge/IF%2019.9%20--%20JCR%202025%20Top%204.2%25-0C2E86?style=flat-square)](https://advanced.onlinelibrary.wiley.com/journal/16163028) 
