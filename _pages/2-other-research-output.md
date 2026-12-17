@@ -34,7 +34,7 @@ This page includes additional research outputs beyond conventional academic publ
 
 * O-Joun Lee, Van Thuy Hoang, Hochan Yang, Ju Hee Shim, Seung Kim, SungGyu Kim: System of Recommending Halal Cosmetics based on Knowledge Graph Representation Learning (지식 그래프 표현 학습에 기반한 할랄 화장품 추천 시스템). Ref. No: KR 1020240159542, 11/2024 (Transferred to **[Shukran Korea Inc.](https://www.shukrankorea.com/), 6 Mil KRW**)
 
-* O-Joun Lee, Van Thuy Hoang: Graph Represntation Learning Method and System Thereof (그래프 표현 학습 방법 및 그 시스템). Ref. No: KR 1020240104783, 08/2024
+* O-Joun Lee, Van Thuy Hoang: Graph Represntation Learning Method and System Thereof (그래프 표현 학습 방법 및 그 시스템). Filed: KR App. No. 10-2024-0104783 (08/2024); Granted: KR Patent No. 10-2948951 (04/2026).
 
 * O-Joun Lee, Van Thuy Hoang, Sang Thanh Nguyen, Dong Kook Park, Doyul Lee: Apparatus and Method for Representation Learning of Knowledge Graph using Heterogeneous Data Comprehensively (이종 데이터를 통합적으로 이용하는 지식 그래프 표현 학습 방법 및 장치). Ref. No: KR 1020240090256, 07/2024
 
