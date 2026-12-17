@@ -36,7 +36,7 @@ This page includes additional research outputs beyond conventional academic publ
 
 * O-Joun Lee, Van Thuy Hoang: Graph Represntation Learning Method and System Thereof (그래프 표현 학습 방법 및 그 시스템). Filed: KR App. No. 10-2024-0104783 (08/2024); Granted: KR Patent No. 10-2948951 (04/2026).
 
-* O-Joun Lee, Van Thuy Hoang, Sang Thanh Nguyen, Dong Kook Park, Doyul Lee: Apparatus and Method for Representation Learning of Knowledge Graph using Heterogeneous Data Comprehensively (이종 데이터를 통합적으로 이용하는 지식 그래프 표현 학습 방법 및 장치). Ref. No: KR 1020240090256, 07/2024
+* O-Joun Lee, Van Thuy Hoang, Sang Thanh Nguyen, Dong Kook Park, Doyul Lee: Apparatus and Method for Representation Learning of Knowledge Graph using Heterogeneous Data Comprehensively (이종 데이터를 통합적으로 이용하는 지식 그래프 표현 학습 방법 및 장치). Filed: KR App. No. 10-2024-0090256 (07/2024); Granted: KR Patent No. 10-3060768 (12/2026).
 
 * O-Joun Lee, Van Thuy Hoang: Apparatus and Method for Training Graph Neural Network based on Graph Augmentation (그래프 증강 기반 그래프 뉴럴 네트워크 학습 방법 및 장치). Ref. No: KR 1020240086072, 07/2024 
 
