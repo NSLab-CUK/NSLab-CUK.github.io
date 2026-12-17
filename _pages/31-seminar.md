@@ -211,7 +211,7 @@ style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 10
 </details>
 
 <details markdown="1">
-  <summary>Y.E. Choi, Review on "ReCoG:Relational and Compact Context Graph Learning for Few-shot Molecular Property Prediction", ICML 2026</summary>
+  <summary>Y.E. Choi, Review on "ReCoG: Relational and Compact Context Graph Learning for Few-shot Molecular Property Prediction", ICML 2026</summary>
   <p align="center"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRVplrNhMpmGerPuxmIq3mr0LZvZB8zLXSYPr0Aa7UkdHjyqCoangLPT8sWv8_2ZQ/pubembed?start=false&loop=false&delayms=3000" width="90%" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"
 style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe></p>
 </details>
