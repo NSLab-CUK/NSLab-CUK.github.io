@@ -65,7 +65,7 @@ _arXiv Preprint --_ Van Thuy Hoang, O-Joun Lee: Mitigating Degree Biases in Mess
 
 <p align="center"><iframe src="https://www.slideshare.net/slideshow/embed_code/key/1ZcadK5rmvpjQB?startSlide=1" width="90%" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe></p>
 
-* Van Thuy Hoang, Huu-Tuong Ho, O-Joun Lee: Context-aware Graph Causality Inference for Few-Shot Molecular Property Prediction. IEEE Transactions on Computational Biology and Bioinformatics 11/2026; 23(6): 2878-2892. <br>
+* Van Thuy Hoang, Huu-Tuong Ho, O-Joun Lee: Context-aware Graph Causality Inference for Few-Shot Molecular Property Prediction. **IEEE Transactions on Computational Biology and Bioinformatics** 11/2026; 23(6): 2878-2892. <br>
 [![DOI](http://img.shields.io/:DOI-10.1109/TCBBIO.2026.3751415-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.1109/TCBBIO.2026.3751415)
 [![arXiv](https://img.shields.io/badge/arXiv-2601.11135-b31b1b?style=flat-square&logo=arxiv&logoColor=red)](https://arxiv.org/abs/2601.11135)
 [![GitHub](https://img.shields.io/badge/GitHub-Data%20&%20Code-9B9B9B?style=flat-square&logo=GitHub)](https://github.com/NSLab-CUK/CaMol)
