@@ -13,6 +13,14 @@ toc_label: "Table of Contents"
 ### 2026
 
 ***
+##### Dec 18th, 2026
+{:.no_toc}
+
+* A research contribution from NS Lab @ CUK is nominated as [one of the major research achievements](https://www.catholic.ac.kr/ko/research/result.do?mode=view&articleNo=278979) of [<img src="/images/CUKLogo.png" alt="drawing" style="height: 20px;"/> The Catholic University of Korea](https://www.catholic.ac.kr/).
+
+<p align="center"><img width="700" src="/images/261218.webp"></p>
+
+***
 ##### Nov 11th, 2026
 {:.no_toc}
 
