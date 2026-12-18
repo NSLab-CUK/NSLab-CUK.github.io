@@ -506,6 +506,11 @@ _Main Collaborator_: Prof. **Sungyeop Jung**, Korea University Sejong Campus
 ***
 ## Media Exposure
 
+* (Dec 17th, 2026) "왜 이 물질일까?" 근거는… 신약 개발 인과 추론 AI 개발하여 생물정보학 분야 최고 국제학술지 ‘IEEE TCBB’에 게재
+  * 가톨릭대학교 [**주요연구성과**](https://www.catholic.ac.kr/ko/research/result.do?mode=view&articleNo=278979&article.offset=0&articleLimit=16)로 선정
+  * Related Paper: [Context-aware Graph Causality Inference for Few-Shot Molecular Property Prediction. **IEEE TCBB**.](https://nslab-cuk.github.io/research/#:~:text=Context%2Daware%20Graph%20Causality%20Inference%20for%20Few%2DShot%20Molecular%20Property%20Prediction)
+  * Related News Articles: [후생신보](https://www.whosaeng.com/176273), [아시아타임즈](https://www.asiatime.co.kr/article/20261217500238), [교수신문](https://www.kyosu.net/news/articleView.html?idxno=213943), [머니투데이](https://www.mt.co.kr/policy/2026/12/17/2026121716191115231), [코리아헬스로그](https://www.koreahealthlog.com/news/articleView.html?idxno=60470)
+
 * (Aug 14th, 2025) 가천대와 함께 전문의료 분야의 'AI 환각' 막을 범용AI 개발
   * 가톨릭대학교 [**주요연구성과**](https://www.catholic.ac.kr/ko/research/result.do?mode=view&articleNo=263055&article.offset=0&articleLimit=16)로 선정
   * Related Project: [이기종 멀티모달 데이터의 의미 통합 표상 기반 인간지향적 인공지능 개발, 정보통신기획평가원(IITP)/**인간지향적차세대도전형AI기술개발**/RS-2025-25443681](https://nslab-cuk.github.io/research/#research-grants:~:text=%E2%80%9CDevelopment%20of%20Human,RS%2D2025%2D25443681)
