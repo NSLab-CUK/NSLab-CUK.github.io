@@ -27,6 +27,28 @@ This page is an archive for papers reviewed by members of the Network Science La
 ***
 ### 2026
 ***
+#### Nov 30th, 2026
+{:.no_toc}
+
+<details markdown="1">
+  <summary>J.M. Kim, Review on "Same Graph Cross-Task Transfer in GNNs: Protocols and Predictors", ICML 2026</summary>
+  <p align="center"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRzqDIgD0IExVIbw5mGH4mtUMsJl9qFZ--QUcewkyJAehKuZ1fuGcbQGeBvo4Juaw/pubembed?start=false&loop=false&delayms=3000" width="90%" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"
+style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe></p>
+</details>
+
+<details markdown="1">
+  <summary>N.H. Eom, Review on "GraphPFN : A Prior-Data Fitted Graph Foundation Model", ICML 2026</summary>
+  <p align="center"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQRRQpYxliq-wCLSJLnVxrh2DYiHAu4xmPq2Zf9tPimrqiscK-vOlSXvtXlI94GVQ/pubembed?start=false&loop=false&delayms=3000" width="90%" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"
+style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe></p>
+</details>
+
+<details markdown="1">
+  <summary>Y.E. Choi, Review on "CHoE: Cross-Domain Heterogeneous Graph Prompt Learning via Structure-Conditioned Experts", IJCAI 2026</summary>
+  <p align="center"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSw51Fis8h5mIyWuHVRoC7DvPscRSUknBM0JfTTLoijFvZTnatnYHuvT5SzbyKEfQ/pubembed?start=false&loop=false&delayms=3000" width="90%" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"
+style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe></p>
+</details>
+
+***
 #### Dec 14th, 2026
 {:.no_toc}
 
