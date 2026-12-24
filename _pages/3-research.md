@@ -69,6 +69,7 @@ _arXiv Preprint --_ Van Thuy Hoang, O-Joun Lee: Mitigating Degree Biases in Mess
 [![DOI](http://img.shields.io/:DOI-10.1109/TCBBIO.2026.3751415-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.1109/TCBBIO.2026.3751415)
 [![arXiv](https://img.shields.io/badge/arXiv-2601.11135-b31b1b?style=flat-square&logo=arxiv&logoColor=red)](https://arxiv.org/abs/2601.11135)
 [![GitHub](https://img.shields.io/badge/GitHub-Data%20&%20Code-9B9B9B?style=flat-square&logo=GitHub)](https://github.com/NSLab-CUK/CaMol)
+[![Hugging Face Spaces](https://img.shields.io/badge/Hugging%20Face-Demo-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/spaces/ojlee/CaMol)
 [![Press](https://custom-icon-badges.demolab.com/badge/Press-0C2E86.svg?style=flat-square&logo=newspaper3&logoColor=FFFFFF)](https://www.mt.co.kr/policy/2026/12/17/2026121716191115231)
 [![GitHub stars](https://img.shields.io/github/stars/NSLab-CUK/CaMol)](https://github.com/NSLab-CUK/CaMol)
 [![GitHub forks](https://img.shields.io/github/forks/NSLab-CUK/CaMol)](https://github.com/NSLab-CUK/CaMol)
