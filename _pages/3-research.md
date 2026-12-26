@@ -347,7 +347,9 @@ _Main Collaborator_: Prof. **Sungyeop Jung**, Korea University Sejong Campus
 [![Link](https://img.shields.io/badge/AI@CUK-Joint%20Journal%20Club-0C2E86?style=flat-square)](https://nslab-cuk.github.io/joint-journal-club/)
 
 * Newcomers to the NS Lab @ CUK are encouraged to review the following reading list to gain a solid understanding of the fundamental concepts and models in graph learning.<br>
-[![Link](https://img.shields.io/badge/NS@CUK-Reading%20List%20for%20Newcomers-0C2E86?style=flat-square)](https://nslab-cuk.github.io/research/reading-list-for-newcomers/)
+[![Link](https://img.shields.io/badge/NS@CUK-Reading%20List%20for%20Newcomers-0C2E86?style=flat-square)](https://nslab-cuk.github.io/gnn-reading-list/)
+[![Link](https://img.shields.io/badge/NS@CUK-Reading%20List%20for%20Newcomers--2025-0C2E86?style=flat-square)](https://nslab-cuk.github.io/research/reading-list-for-newcomers/)
+[![Link](https://img.shields.io/badge/NS@CUK-Reading%20List%20for%20Newcomers--2023-0C2E86?style=flat-square)](https://nslab-cuk.github.io/research/reading-list-for-newcomers/2023-12-14/)<br>
 [![repo](https://custom-icon-badges.demolab.com/badge/Google%20Research%20Blog-0C2E86.svg?style=flat-square&logo=repo&logoColor=FFFFFF)](https://research.google/blog/the-evolution-of-graph-learning/)
 [![repo](https://custom-icon-badges.demolab.com/badge/GraphUserGroup-0C2E86.svg?style=flat-square&logo=repo&logoColor=FFFFFF)](https://www.graphusergroup.com/)
 
