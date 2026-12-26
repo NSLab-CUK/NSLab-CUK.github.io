@@ -104,11 +104,9 @@ The Network Science Lab operates under The Department of Artificial Intelligence
 <p align="center"><a href="https://ai.catholic.ac.kr/"><img align="center" src="/images/AI_Logo.png" style="width : 300px; margin : 15px"></a><a href="https://datascience.catholic.ac.kr/"><img align="center" src="/images/DS_Logo.png" style="width : 300px; margin : 15px"></a></p>
 
 * [![Website](https://img.shields.io/badge/-The%20Catholic%20University%20Korea-0C2E86?style=flat-square&logo=%2Fe%2F&logoColor=FFFFFF)](https://www.catholic.ac.kr/english/main.do)
-* [![Website](https://img.shields.io/badge/-The%20Graduate%20School-0C2E86?style=flat-square&logo=%2Fe%2F&logoColor=FFFFFF)](https://cukadmin.catholic.ac.kr/gscuk.eng/index.html)
-* [![Website](https://img.shields.io/badge/-The%20CUK%20Journal-0C2E86?style=flat-square&logo=%2Fe%2F&logoColor=FFFFFF)](http://www.cukjournal.com/)
+* [![Website](https://img.shields.io/badge/-The%20Graduate%20School-0C2E86?style=flat-square&logo=%2Fe%2F&logoColor=FFFFFF)](https://gs.catholic.ac.kr/gs/index.do)
 * [![Website](https://img.shields.io/badge/-The%20CUK%20Portal-0C2E86?style=flat-square&logo=%2Fe%2F&logoColor=FFFFFF)](https://uportal.catholic.ac.kr/)
 * [![Website](https://img.shields.io/badge/-The%20CUK%20Cyber%20Campus-0C2E86?style=flat-square&logo=%2Fe%2F&logoColor=FFFFFF)](https://e-cyber.catholic.ac.kr/)
-* [![Website](https://img.shields.io/badge/-AIM%20(Student%20Academic%20Society)-0C2E86?style=flat-square&logo=%2Fe%2F&logoColor=FFFFFF)](https://cuk-aim.github.io/)
 
 
 ***
