@@ -72,7 +72,6 @@ Recommended skills for the applicants are as follows;
 * Songsim (*Sacred Heart* in Korean) Global Campus, The Catholic University of Korea, <br>43, Jibong-ro, Bucheon, Gyeonggi-do 14662, Republic of Korea
   * [![Map](https://img.shields.io/badge/Director-Michael%20Hall%20T404-0C2E86?style=flat-square&logo=GoogleMaps&logoColor=white)](https://goo.gl/maps/2W2nVL7KKWWMnWq89)
   * [![Map](https://img.shields.io/badge/Lab%20%231-Sophie%20Barat%20Hall%20B348-0C2E86?style=flat-square&logo=GoogleMaps&logoColor=white)](https://goo.gl/maps/QN3KLhGJC1RYcnNH6)
-  * [![Map](https://img.shields.io/badge/Lab%20%232-Sophie%20Barat%20Hall%20B349-0C2E86?style=flat-square&logo=GoogleMaps&logoColor=white)](https://goo.gl/maps/QN3KLhGJC1RYcnNH6)
 * 경기도 부천시 지봉로 43 가톨릭대학교 성심교정 소피이바라관(B관) 첨단학과클러스터 B348호 네트워크과학연구실
 
 
@@ -92,7 +91,6 @@ Recommended skills for the applicants are as follows;
 
 * ![phone](https://custom-icon-badges.demolab.com/badge/Director-%2B82%E2%80%932%E2%80%932164%E2%80%935516-0C2E86.svg?style=flat-square&logo=phone&logoColor=FFFFFF)
 * ![phone](https://custom-icon-badges.demolab.com/badge/Lab%20%231-%2B82%E2%80%932%E2%80%932164%E2%80%935519-0C2E86.svg?style=flat-square&logo=phone&logoColor=FFFFFF)
-* ![phone](https://custom-icon-badges.demolab.com/badge/Lab%20%232-%2B82%E2%80%932%E2%80%932164%E2%80%935523-0C2E86.svg?style=flat-square&logo=phone&logoColor=FFFFFF)
 * ![phone](https://custom-icon-badges.demolab.com/badge/Fax-%2B82%E2%80%932%E2%80%932164%E2%80%935522-0C2E86.svg?style=flat-square&logo=phone&logoColor=FFFFFF)
 
 
