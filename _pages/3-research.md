@@ -51,11 +51,6 @@ _arXiv Preprint --_ Van Thuy Hoang, O-Joun Lee: Mitigating Degree Biases in Mess
 [![DOI](http://img.shields.io/:DOI-10.3390/s23084168-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.3390/s23084168)
 [![Press](https://custom-icon-badges.demolab.com/badge/Press-0C2E86.svg?style=flat-square&logo=newspaper3&logoColor=FFFFFF)](http://ct.moreover.com/?a=50722602882&p=1gw&v=1&x=cSHc4cljmIjt1lrdFa24BQ)
 
-* Thanh Sang Nguyen, Jooho Lee, Van Thuy Hoang, O-Joun Lee: Connector 0.5: A unified framework for graph representation learning. arXiv preprint 04/2023; arXiv:2304.13195. <br>
-[![arXiv](https://img.shields.io/badge/arXiv-2304.13195-b31b1b?style=flat-square&logo=arxiv&logoColor=red)](https://arxiv.org/abs/2304.13195)
-[![GitHub](https://img.shields.io/badge/GitHub-Data%20&%20Code-9B9B9B?style=flat-square&logo=GitHub)](https://github.com/NSLab-CUK/Connector)
-[![GitHub stars](https://img.shields.io/github/stars/NSLab-CUK/Connector)](https://github.com/NSLab-CUK/Connector)
-[![GitHub forks](https://img.shields.io/github/forks/NSLab-CUK/Connector)](https://github.com/NSLab-CUK/Connector)
 
 ***
 ## Molecular Machine Learning
@@ -69,6 +64,7 @@ _arXiv Preprint --_ Van Thuy Hoang, O-Joun Lee: Mitigating Degree Biases in Mess
 [![DOI](http://img.shields.io/:DOI-10.1109/TCBBIO.2026.3751415-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.1109/TCBBIO.2026.3751415)
 [![arXiv](https://img.shields.io/badge/arXiv-2601.11135-b31b1b?style=flat-square&logo=arxiv&logoColor=red)](https://arxiv.org/abs/2601.11135)
 [![GitHub](https://img.shields.io/badge/GitHub-Data%20&%20Code-9B9B9B?style=flat-square&logo=GitHub)](https://github.com/NSLab-CUK/CaMol)
+[![Hugging Face Models](https://img.shields.io/badge/Hugging%20Face-Model-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/NSLab-CUK/CaMol)
 [![Hugging Face Spaces](https://img.shields.io/badge/Hugging%20Face-Demo-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/spaces/ojlee/CaMol)
 [![Press](https://custom-icon-badges.demolab.com/badge/Press-0C2E86.svg?style=flat-square&logo=newspaper3&logoColor=FFFFFF)](https://www.mt.co.kr/policy/2026/12/17/2026121716191115231)
 [![GitHub stars](https://img.shields.io/github/stars/NSLab-CUK/CaMol)](https://github.com/NSLab-CUK/CaMol)
@@ -112,9 +108,6 @@ _Main Collaborators_: Prof. **Tae-Hwe Heo** and Prof. **Seung-Hyun Jung**, The C
 * O-Joun Lee, Hyeon-Ju Jeon, Jason J. Jung: Learning Multi-Resolution Representations of Research Patterns in Bibliographic Networks. **Journal of Informetrics** 02/2021; 15(1): 101126. <br>
 [![DOI](http://img.shields.io/:DOI-10.1016/j.joi.2020.101126-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.1016/j.joi.2020.101126) 
 [![GitHub](https://img.shields.io/badge/GitHub-Data%20&%20Code-9B9B9B?style=flat-square&logo=GitHub)](https://github.com/higd963/Multi-resolution-Network-Embedding)
-
-* O-Joun Lee, Seungha Hong, Jin-Taek Kim: Interinstitutional Research Team Formation Based on Bibliographic Network Embedding. Mobile Information Systems 02/2021; 2021: 6629520. <br>
-[![DOI](http://img.shields.io/:DOI-10.1155/2021/6629520-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.1155/2021/6629520)
 
 * Hyeon-Ju Jeon, O-Joun Lee, Jason. J. Jung: Is Performance of Scholars Correlated to Their Research Collaboration Patterns?. Frontiers in Big Data 11/2019; 2(39). <br>
 [![DOI](http://img.shields.io/:DOI-10.3389/fdata.2019.00039-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.3389/fdata.2019.00039) 
@@ -162,9 +155,6 @@ _Main Collaborators_: Prof. **Tae-Hwe Heo** and Prof. **Seung-Hyun Jung**, The C
 [![GitHub stars](https://img.shields.io/github/stars/NSLab-CUK/Halal-or-Not)](https://github.com/NSLab-CUK/Halal-or-Not)
 [![GitHub forks](https://img.shields.io/github/forks/NSLab-CUK/Halal-or-Not)](https://github.com/NSLab-CUK/Halal-or-Not)
 
-* Van Thuy Hoang, Ho-Chan Yang, Ju-Hee Shim, O-Joun Lee: Halal Cosmetic Recommendation based on Knowledge Graph Representation Learning. The 10th International Conference on Next Generation Computing (ICNGC 2024), Angeles City, Philippines; 11/2024. <br>
-[![Drive](https://img.shields.io/badge/Drive-Slides-4285F4?style=flat-square&logo=Google+Drive)](https://drive.google.com/file/d/1u22Tw6idgJ0Cf5-b05rgk4CcPb0Vi-dz/view?usp=sharing)
-[![YouTube](https://img.shields.io/badge/YouTube-Presentation-red?style=flat-square&logo=YouTube)](https://youtu.be/Xr1JvQfqdII)
 
 ***
 ## Explainable Recommendation
@@ -205,8 +195,6 @@ _Main Collaborator_: **Hyeon-Ju Jeon**, Korea Institute of Atmospheric Predictio
 ### Atmospheric State Estimation
 {:.no_toc}
 
-* Hyeon-Ju Jeon, Rae-Seol Park, Hyun-Jun Han, Eun-Hee Lee, Jeon-Ho Kang, Gil Lee, In-Hyuk Kwon, Junghan Kim, Won Moo Kim, O-Joun Lee: [KIAPS Team](https://aiweatherquest.ecmwf.int/team/kiaps/), AI Weather Quest, European Centre for Medium-Range Weather Forecasts (ECMWF).
-
 * Hyeon-Ju Jeon, Jeon-Ho Kang, In-Hyuk Kwon, O-Joun Lee: Discovering Spatial Correlations of Earth Observations for Weather Forecasting using Graph Structure Learning. Proceedings of the 2025 ACM International Conference on Research in Adaptive and Convergent Systems (RACS 2025), Ho Chi Minh, Vietnam; 11/2025. <br>
 _arXiv Preprint --_ Hyeon-Ju Jeon, Jeon-Ho Kang, In-Hyuk Kwon, O-Joun Lee: Discovering Spatial Correlations between Earth Observations in Global Atmospheric State Estimation by using Adaptive Graph Structure Learning. arXiv preprint 08/2025; arXiv:2508.07659. <br>
 [![DOI](http://img.shields.io/:DOI-10.1145/3769002.3769956-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.1145/3769002.3769956)
@@ -217,11 +205,6 @@ _arXiv Preprint --_ Hyeon-Ju Jeon, Jeon-Ho Kang, In-Hyuk Kwon, O-Joun Lee: Disco
 [![GitHub](https://img.shields.io/badge/GitHub-Data%20&%20Code-9B9B9B?style=flat-square&logo=GitHub)](https://github.com/higd963/CloudNine)
 [![GitHub stars](https://img.shields.io/github/stars/higd963/CloudNine)](https://github.com/higd963/CloudNine)
 [![GitHub forks](https://img.shields.io/github/forks/higd963/CloudNine)](https://github.com/higd963/CloudNine)
-
-* Hyeon-Ju Jeon, Jeon-Ho Kang, In-Hyuk Kwon, O-Joun Lee: CloudNine: Analyzing Meteorological Observation Impact on Weather Prediction Using Explainable Graph Neural Networks. arXiv preprint 02/2024; arXiv:2402.14861. <br>
-[![arXiv](https://img.shields.io/badge/arXiv-2402.14861-b31b1b?style=flat-square&logo=arxiv&logoColor=red)](https://arxiv.org/abs/2402.14861)
-[![Drive](https://img.shields.io/badge/Drive-Slides-4285F4?style=flat-square&logo=Google+Drive)](https://drive.google.com/file/d/1gyXXVqs9Fg3m9joqmUTtwW6GX3uQkBOU/view?usp=sharing)
-[![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video-red?style=flat-square&logo=YouTube)](https://youtu.be/vqhk6fCCGR0)
 
 * Hyeon-Ju Jeon, Jeon-Ho Kang, In-Hyuk Kwon, O-Joun Lee: Explainable Graph Neural Networks for Observation Impact Analysis in Atmospheric State Estimation. The Explainable Machine Learning for Sciences Workshop (XAI4Sci) held in conjunction with the 38th AAAI Conference on Artificial Intelligence (AAAI 2024), Vancouver, Canada; 02/2024. <br>
 [![arXiv](https://img.shields.io/badge/arXiv-2403.17384-b31b1b?style=flat-square&logo=arxiv&logoColor=red)](https://arxiv.org/abs/2403.17384)
@@ -251,33 +234,6 @@ _Main Collaborator_: Prof. **Jun Young Kim**, The Catholic University of Korea
 
 ***
 # Multidisciplinary Research
-
-***
-## Digital Literature
-{:.no_toc}
-
-* Eun-Soon You: Literary Studies in the Age of Artificial Intelligence: A Deep Learning-Based Analysis of Balzac's ≪ La Comedie humaine ≫. Trans- 02/2026; 20: 193-218. (In Korean) <br>
-[![DOI](http://img.shields.io/:DOI-10.23086/trans.2026.20.06-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.23086/trans.2026.20.06)
-
-* Eun-Soon You, Sun-Jung Ryu, O-Joun Lee: A Study on the ‘Esprit’ Indices of The Barber of Seville and The Marriage of Figaro Using the Vocabulary-Based Text Analysis Tool LIWC-22. Story & Image Telling 06/2024; 27: 93-119. (In Korean) <br>
-[![DOI](http://img.shields.io/:DOI-10.22758/sni.2024.27.093-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.22758/sni.2024.27.093)
-
-* Sun-Jung Ryu, Eun-Soon You: Literary Research Using Digital Analysis Tools: A Case Study of 『Dangerous Liaisons』. The Journal of the Convergence on Culture Technology 05/2024; 10(3): 173-180. (In Korean) <br>
-[![DOI](http://img.shields.io/:DOI-10.17703/JCCT.2024.10.3.173-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.17703/JCCT.2024.10.3.173)
-
-* Eun-Soon You, Sun-Jung Ryu: Étude sur l’enseignement de la littérature française à l’ère numérique. Enseignement de Langue et Littérature Françaises 03/2024; 84: 151-187. (In Korean) <br>
-[![DOI](http://img.shields.io/:DOI-10.36747/ellf84.6-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.36747/ellf84.6)
-
-* Eun-Soon You, Sun-Jung Ryu: New reading literature in the digital age : Construction of Albert Camus’ digital literature house. Humanities Contents 12/2023; (71): 107-135. (In Korean) <br>
-[![DOI](http://img.shields.io/:DOI-10.18658/humancon.2023.12.107-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.18658/humancon.2023.12.107)
-
-***
-## Computational Social Sciences
-{:.no_toc}
-
-* Yoewon Yoon, Hee-Ju Kang, Juae Park, Jooho Lee, Kyoung Yeon Moon, O-Joun Lee: Media Discourse and Child Maltreatment in Korea: A Semantic Network Analysis of Policy-Driven Narrative Shifts. Journal of Social Work and Welfare Policy 05/2026; 4(1): 197. <br>
-[![DOI](http://img.shields.io/:DOI-10.33790/jswwp1100197-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.33790/jswwp1100197)
-
 
 ***
 ## Medical Image and Signal Processing
@@ -314,16 +270,11 @@ _Main Collaborator_: Prof. **Hae Gyun Lim**, Pukyong National University
 * Hae Gyun Lim†, O-Joun Lee†, K. Kirk Shung, Jin-Taek Kim, Hyung Ham Kim: Classification of Breast Cancer Cells Using the Integration of High-Frequency Single-Beam Acoustic Tweezers and Convolutional Neural Networks. Cancers 05/2020; 12(5): 1212. (†: Co-first authors) <br>
 [![DOI](http://img.shields.io/:DOI-10.3390/cancers12051212-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.3390/cancers12051212)
 
-* Jeong Eun Lee, Hyeon-Ju Jeon, O-Joun Lee, Hae Gyun Lim: Blood Glucose Classification Using high-Frequency Ultrasound and Artificial Intelligence. The 2023 IEEE International Ultrasonics Symposium (IEEE IUS 2023), Montreal, Canada; 09/2023 <br>
-[![Drive](https://img.shields.io/badge/Drive-Poster-4285F4?style=flat-square&logo=Google+Drive)](https://drive.google.com/file/d/1GUoRZhbhRHc8hNTWGhlYDD_Re6mNVPwt/view?usp=sharing)
-
-* Ji Won Nam, Hyeon-Ju Jeon, Jeong Eun Lee, O-Joun Lee, Hae Gyun Lim: Classification of Red Blood Cells for the Diagnosis of dysnatremia Based on Ultrasound and Convolutional Neural Networks. The 2023 IEEE International Ultrasonics Symposium (IEEE IUS 2023), Montreal, Canada; 09/2023 <br>
-[![Drive](https://img.shields.io/badge/Drive-Poster-4285F4?style=flat-square&logo=Google+Drive)](https://drive.google.com/file/d/1SlepM15zrz8L5jP0Z96vSluohlZS8Fgr/view?usp=sharing)
-
 ### Marine Environment Monitoring System
 {:.no_toc}
 
-* Daehun Kim, Hyeon-Ju Jeon, Yeongho Sung, Jin Hyeong Park, O-Joun Lee, Hae Gyun Lim: Real-time tracking system for red tides through acoustic signals and artificial intelligence. [The 2024 IEEE Ultrasonics, Ferroelectrics, and Frequency Control Joint Symposium (UFFC-JS 2024)](https://2024.ieee-uffc-js.org/), Taipei, Taiwan; 09/2024
+* Daehun Kim, Hyeon-Ju Jeon, Badrinathan Sridharan, Hye Yun Jeong, Won-Kyo Jung, O-Joun Lee†, Hae Gyun Lim†: Ultrasound and deep learning integration for automated real-time red tide monitoring. Sensors and Actuators, A: Physical 02/2027; 414: 118921. (†: Co-correspondence) <br>
+[![DOI](http://img.shields.io/:DOI-10.1016/j.sna.2026.118921-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.1016/j.sna.2026.118921)
 
 ### Diagnosis and Staging of Liver Fibrosis
 {:.no_toc}
@@ -351,10 +302,6 @@ _Main Collaborator_: Prof. **Sungyeop Jung**, Korea University Sejong Campus
 * Minsun Cho, Jinwoo Jeong, Taeheon Lee, O-Joun Lee, Sungyeop Jung: Data-Driven Auto-Calibration of a Dynamic Compact Model for Resistive Switching Memories. The 247th Electrochemical Society (ECS) Meeting, Montreal, Canada; 05/2025. <br>
 [![DOI](http://img.shields.io/:DOI-10.1149/MA2025--01331662mtgabs-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.1149/MA2025-01331662mtgabs)
 
-* Minsun Cho, Taeheon Lee, O-Joun Lee, Sungyeop Jung: Transfer Learning for Semiconductor Device Simulation. The 9th IEEE/IEIE International Conference On Consumer Electronics Asia (ICCE-Asia 2024), Danang, Vietnam; 11/2024.
-
-* Minsun Cho, Jinwoo Jung, Taeheon Lee, Wolfgang Goes, Ahmed Nejim, O-Joun Lee, Sungyeop Jung: Data-Driven Auto-Calibration of a Dynamic Compact Model for Resistive Switching Memories. [The 2024 Wiley Forum Fall Meeting](https://www.wileyforum2024.com/), Seoul, Korea; 10/2024.
-
 * Minsun Cho, Marin Franot, O-Joun Lee, Sungyeop Jung: A Neural Compact Model Based-on Transfer Learning for Organic FETs with Gaussian Disorder. **Journal of Materials Chemistry C** 09/2024; 12(41): 16691–16700. <br>
 [![DOI](http://img.shields.io/:DOI-10.1039/D4TC01224K-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.1039/D4TC01224K)
 [![Drive](https://img.shields.io/badge/Drive-Journal%20Cover-4285F4?style=flat-square&logo=Google+Drive)](https://drive.google.com/file/d/1WrzvF0TuSeqUKLfSmgWL4-ZAsjl7PZIa/view?usp=sharing)
@@ -363,8 +310,6 @@ _Main Collaborator_: Prof. **Sungyeop Jung**, Korea University Sejong Campus
 * Minsun Cho, O-Joun Lee, Sungyeop Jung: A Neural Compact Model Based on Transfer Learning for Organic FETs. The 245th Electrochemical Society (ECS) Meeting, San Francisco, CA, USA; 05/2024 <br>
 [![DOI](http://img.shields.io/:DOI-10.1149/MA2024--01311549mtgabs-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.1149/MA2024-01311549mtgabs)
 
-* Minsun Cho, O-Joun Lee, Sungyeop Jung: An Artificial Neural Network-based Compact Model for Organic Field-Effect Transistors with the Gaussian Disorder Model. [The 2023 Asia-Pacific Workshop on Advanced Semiconductor Devices (AWAD 2023)](https://www.ieice.org/es/sdm/jpn/awad2023/index.html), Yokohama, Japan; 07/2023 <br>
-[![Drive](https://img.shields.io/badge/Drive-Poster-4285F4?style=flat-square&logo=Google+Drive)](https://drive.google.com/file/d/1fv7gLmXkhWWx31pbOmwLEgO80h_gE0hT/view?usp=sharing)
 
 ***
 ## Ground Penetrating Radar Image Analysis
