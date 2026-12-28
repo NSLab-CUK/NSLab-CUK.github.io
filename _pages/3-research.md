@@ -402,7 +402,7 @@ _Main Collaborator_: Prof. **Sungyeop Jung**, Korea University Sejong Campus
 {:.no_toc}
 
 * “A Study on Improving Dispatch and Operations through Analysis of Ddokbus Usage and Operational Data,” supported by the Gyeonggi ANCHOR(G-ANCHOR) Project and funded by MOE of Korea and Gyeonggi Province (Dec 2026 – Feb 2028, 75 Mil KRW), by cooperating with [Gyeonggi Transport Corporation (GTRANS)](https://www.gtrans.or.kr/web/index.do) (PI: **O-Joun Lee**)
-  * _In Korean_: 똑버스 이용·운행 데이터 분석을 통한 배차 및 운영 개선방안 연구, 경기도/경기도경제과학진흥원/경기도 지역성장 인재양성체계(앵커)-[경기교통공사](https://www.gtrans.or.kr/web/index.do)
+  * _In Korean_: 똑버스 이용·운행 데이터 분석을 통한 배차 및 운영 개선방안 연구, 경기도/경기도경제과학진흥원/앵커 지산학협력기술개발과제-[경기교통공사](https://www.gtrans.or.kr/web/index.do)
 * “Development of an Automated Veterinary Clinical Document Generation System Using Iterative Retrieval and a Multi-Agent Architecture,” supported by the Gyeonggi RISE Project and funded by MOE of Korea and Gyeonggi Province (Jun 2026 – Dec 2026, 30 Mil KRW), by cooperating with [Petobio Co., Ltd.](https://www.petobio.com/en) (PI: **O-Joun Lee**)
   * _In Korean_: 반복적 검색 및 다중 에이전트 구조를 활용한 수의료 임상 문서 작성 자동화 시스템 개발, 경기도/경기도경제과학진흥원/RISE 지산학협력기술개발과제-[주식회사 페토바이오](https://www.petobio.com/)/2026-ANCHOR-09-A02-021
   * _Project Demo_: [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%231-red?style=flat-square&logo=YouTube)](https://youtu.be/lASkJRYXzIs) [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%232-red?style=flat-square&logo=YouTube)](https://youtu.be/WaW3VXmU0KQ)
