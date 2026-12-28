@@ -27,6 +27,28 @@ This page is an archive for papers reviewed by members of the Network Science La
 ***
 ### 2026
 ***
+#### Dec 28th, 2026
+{:.no_toc}
+
+<details markdown="1">
+  <summary>N.H. Eom, Review on "FairGSE : Fairness-Aware Graph Neural Network without High False Positive Rates", AAAI 2026</summary>
+  <p align="center"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vR46TSed14qgMw68_CaAQR4rXz3geG8NXTNMpZWXhxcObO5ZXGLKi9MgvK2gaUSQg/pubembed?start=false&loop=false&delayms=3000" width="90%" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"
+style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe></p>
+</details>
+
+<details markdown="1">
+  <summary>W.L. Kim, Review on "Networked Inequality: Preferential Attachment Bias in Graph Neural Network Link Prediction", ICML 2024</summary>
+  <p align="center"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSa-_q4C4-gZjXsBhwfcz7g8qBYlao-KBLUHZbz6neMHUeLpxp7V5KjuWyW3W7miA/pubembed?start=false&loop=false&delayms=3000" width="90%" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"
+style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe></p>
+</details>
+
+<details markdown="1">
+  <summary>Y.E. Choi, Review on "FairGP: A Scalable and Fair Graph Transformer Using Graph Partitioning", AAAI 2025</summary>
+  <p align="center"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRv-gg1vf7tFcwY2AGN8NkPMIM50vyCA0M_bmjezIeMJlgsPePXQKxKtJoCJsg3AQ/pubembed?start=false&loop=false&delayms=3000" width="90%" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"
+style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe></p>
+</details>
+
+***
 #### Dec 21st, 2026
 {:.no_toc}
 
