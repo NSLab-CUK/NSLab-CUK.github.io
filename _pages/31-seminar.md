@@ -27,7 +27,7 @@ This page is an archive for papers reviewed by members of the Network Science La
 ***
 ### 2027
 ***
-#### Jan 04th, 2026
+#### Jan 04th, 2027
 {:.no_toc}
 
 <details markdown="1">
