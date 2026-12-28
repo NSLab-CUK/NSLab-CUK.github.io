@@ -13,6 +13,14 @@ toc_label: "Table of Contents"
 ### 2026
 
 ***
+##### Dec 28th, 2026
+{:.no_toc}
+
+* We started a regional industry‑academia cooperation technology development project, affiliated with the Gyeonggi ANCHOR(G-ANCHOR) Project, on "A Study on Improving Dispatch and Operations through Analysis of Ddokbus Usage and Operational Data (똑버스 이용·운행 데이터 분석을 통한 배차 및 운영 개선방안 연구)," funded by MOE of Korea (교육부) and Gyeonggi Province (경기도) (Dec 2026 -- Feb 2028, 75 Mil KRW), by cooperating with [Gyeonggi Transport Corporation (GTRANS)](https://www.gtrans.or.kr/web/index.do).
+
+<p align="center"><a href="https://nslab-cuk.github.io/"><img align="center" src="/images/Logo_Square.png" style="width : 110px; margin : 10px"></a><a href="https://www.gtrans.or.kr/web/index.do"><img align="center" src="/images/GTRANS_Logo.png" style="width : 170px; margin : 10px"></a><a href="https://www.gg.go.kr/"><img align="center" src="/images/Gyeonggi_Logo.png" style="width : 120px; margin : 10px"></a><a href="https://www.moe.go.kr/"><img align="center" src="/images/MOE_Logo.png" style="width : 100px; margin : 10px"></a></p>
+
+***
 ##### Dec 18th, 2026
 {:.no_toc}
 
