@@ -86,18 +86,18 @@ Membership
 ------------
 
 * [대한의용생체공학회](https://kosombe.or.kr/society/sub04.html), 학술위원, 2026
-* [한국정보과학회](https://www.kiise.or.kr/) [데이터소사이어티](https://dbsociety.kr/), 이사, since Feb 2025
-* [한국스마트미디어학회](https://kism.jams.or.kr/co/main/jmMain.kci), 상임이사, since Jan 2023
-* [한국차세대컴퓨팅학회](http://www.kingpc.or.kr/wp/), 이사, since Jan 2023
+* [한국정보과학회](https://www.kiise.or.kr/) [데이터소사이어티](https://dbsociety.kr/), 이사, Feb 2025--Dec 2025
+* [한국스마트미디어학회](https://kism.jams.or.kr/co/main/jmMain.kci), 상임이사, Jan 2023--Dec 2024
+* [한국차세대컴퓨팅학회](http://www.kingpc.or.kr/wp/), 이사, Jan 2023--Present
 
 Editorship
 ------------
 
-* Editorial Board Member, [Scientific Reports](https://www.nature.com/srep/), since May 2026
-* Editorial Board Member, [Discover Computer Vision](https://link.springer.com/journal/44584), since May 2026
-* Editorial Board Member, [Academia AI and Applications](https://www.academia.edu/journals/academia-ai-and-applications/about/editorial-board?source=journal-top-nav), since May 2025
+* Editorial Board Member, [Scientific Reports](https://www.nature.com/srep/), May 2026--Present
+* Editorial Board Member, [Discover Computer Vision](https://link.springer.com/journal/44584), May 2026--Present
+* Editorial Board Member, [Academia AI and Applications](https://www.academia.edu/journals/academia-ai-and-applications/about/editorial-board?source=journal-top-nav), May 2025--Present
 * Guest Editor, Applied Sciences, Special Issue on "[Machine Learning and Artificial Intelligence for Human Information Analysis](https://www.mdpi.com/journal/applsci/special_issues/9E6QLH63AE)."
-* Academic Editor, [Plos One](https://journals.plos.org/plosone/static/editorial-board), since Dec 2022
+* Academic Editor, [Plos One](https://journals.plos.org/plosone/static/editorial-board), Dec 2022--Mar 2025
 * Guest Editor, Sensors, Special Issue on "[Machine Learning and AI for Medical Data Analysis](https://www.mdpi.com/journal/sensors/special_issues/mdata_analysis)."
 * Corresponding Guest Editor, Concurrency and Computation: Practice and Experience (CCPE), Special Issue on "[Multimedia Content Analysis for Explainable Recommendation and Retrieval (RACS 2020)](http://www.cc-pe.net/journalinfo/issues/2020.html#RACS2020)."
 * Corresponding Guest Editor, Sustainability, Special Issue on "[Human-Centric Urban Services](https://www.mdpi.com/journal/sustainability/special_issues/human_centric_urban_sus)."
@@ -127,29 +127,6 @@ Conference Committee
 * Program Committee Member, The 8th EAI International Conference on Big Data Technologies and Applications (BDTA 2017), Gwangju, Korea, 11/2017.
 * Committee Member, The 13th International Conference on Intelligent Environments (IE 2017), Seoul, Korea, 08/2017.
 * Workshop Chair, The 1st International Workshop on Digital Humanity with Big Data (DiHuBiDa 2016), affiliated with the 7th EAI International Conference on Big Data Technologies and Applications (BDTA 2016), Seoul, Korea, 11/2016.
-
-Peer Review
-------------
-
-* Reviewer, Computers, since Sep 2020
-* Reviewer, Complexity, since Aug 2020
-* Reviewer, Technology in Society, since Aug 2020
-* Reviewer, Symmetry, since Aug 2020
-* Reviewer, Applied Sciences, since Jun 2020
-* Reviewer, Plos One, since Apr 2020
-* Reviewer, IEEE Transactions on Mobile Computing, since Feb 2020
-* Reviewer, Digital Scholarship in the Humanities, since Dec 2019
-* Reviewer, Journal of Artificial Intelligence Humanities, since Oct 2019
-* Reviewer, IEEE Transactions on Industrial Informatics, since Jul 2019
-* Reviewer, Journal of Ambient Intelligence and Humanized Computing, since Jun 2019
-* Reviewer, Smart Media Journal, since Apr 2019
-* Reviewer, Open Engineering, since Jan 2019
-* Reviewer, Concurrency and Computation: Practice and Experience, since Jan 2019
-* Reviewer, International Journal of Information Management, since Dec 2018
-* Reviewer, IEEE Access, since Jul 2018
-* Reviewer, Future Generation Computer Systems, since Nov 2017
-* Reviewer, Multimedia Tools and Applications, since Aug 2017
-* Reviewer, PeerJ Computer Science, since Mar 2016
 
 ***
 
