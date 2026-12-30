@@ -401,7 +401,7 @@ _Main Collaborator_: Prof. **Sungyeop Jung**, Korea University Sejong Campus
 ### Industry-Academic Collaboration Projects
 {:.no_toc}
 
-* “A Study on Improving Dispatch and Operations through Analysis of Ddokbus Usage and Operational Data,” supported by the Gyeonggi ANCHOR(G-ANCHOR) Project and funded by MOE of Korea and Gyeonggi Province (Dec 2026 – Feb 2028, 75 Mil KRW), by cooperating with [Gyeonggi Transport Corporation (GTRANS)](https://www.gtrans.or.kr/web/index.do) (PI: **O-Joun Lee**)
+* “A Study on Improving Dispatch and Operations through Analysis of Ddokbus Usage and Operational Data,” supported by the Gyeonggi ANCHOR (G-ANCHOR) Project and funded by MOE of Korea and Gyeonggi Province (Dec 2026 – Feb 2028, 75 Mil KRW), by cooperating with [Gyeonggi Transport Corporation (GTRANS)](https://www.gtrans.or.kr/web/index.do) (PI: **O-Joun Lee**)
   * _In Korean_: 똑버스 이용·운행 데이터 분석을 통한 배차 및 운영 개선방안 연구, 경기도/경기도경제과학진흥원/앵커 지산학협력기술개발과제-[경기교통공사](https://www.gtrans.or.kr/web/index.do)
 * “Development of an Automated Veterinary Clinical Document Generation System Using Iterative Retrieval and a Multi-Agent Architecture,” supported by the Gyeonggi RISE Project and funded by MOE of Korea and Gyeonggi Province (Jun 2026 – Dec 2026, 30 Mil KRW), by cooperating with [Petobio Co., Ltd.](https://www.petobio.com/en) (PI: **O-Joun Lee**)
   * _In Korean_: 반복적 검색 및 다중 에이전트 구조를 활용한 수의료 임상 문서 작성 자동화 시스템 개발, 경기도/경기도경제과학진흥원/RISE 지산학협력기술개발과제-[주식회사 페토바이오](https://www.petobio.com/)/2026-ANCHOR-09-A02-021
@@ -458,6 +458,10 @@ _Main Collaborator_: Prof. **Sungyeop Jung**, Korea University Sejong Campus
 
 ***
 ## Media Exposure
+
+* (Dec 28th, 2026) 경기교통공사·가톨릭대 맞손… AI·데이터 '똑버스' 공동연구 착수
+  * Related Project: [똑버스 이용·운행 데이터 분석을 통한 배차 및 운영 개선방안 연구, 경기도/경기도경제과학진흥원/앵커 지산학협력기술개발과제-**경기교통공사**](https://nslab-cuk.github.io/research/#research-grants:~:text=%EB%98%91%EB%B2%84%EC%8A%A4%20%EC%9D%B4%EC%9A%A9%C2%B7%EC%9A%B4%ED%96%89%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%B6%84%EC%84%9D%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EB%B0%B0%EC%B0%A8%20%EB%B0%8F%20%EC%9A%B4%EC%98%81%20%EA%B0%9C%EC%84%A0%EB%B0%A9%EC%95%88%20%EC%97%B0%EA%B5%AC)
+  * Related News Articles: [뉴스핌](https://www.newspim.com/news/view/20261228000408), [뉴시스](https://www.newsis.com/view/NISX20261228_0003925679), [경인매일](https://www.kmaeil.com/news/articleView.html?idxno=663518), [아시아타임즈](https://www.asiatime.co.kr/article/20261228500200), [CNB뉴스](https://www.cnbnews.com/news/articleView.html?idxno=1030421), [메트로신문](https://www.metroseoul.co.kr/article/20261228500329), [아이뉴스24](https://www.inews24.com/view/9992641), [포인트데일리](https://www.pointdaily.co.kr/news/articleView.html?idxno=331578)
 
 * (Dec 17th, 2026) "왜 이 물질일까?" 근거는… 신약 개발 인과 추론 AI 개발하여 생물정보학 분야 최고 국제학술지 ‘IEEE TCBB’에 게재
   * 가톨릭대학교 [**주요연구성과**](https://www.catholic.ac.kr/ko/research/result.do?mode=view&articleNo=278979&article.offset=0&articleLimit=16)로 선정
