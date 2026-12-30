@@ -453,7 +453,7 @@ _Main Collaborator_: Prof. **Sungyeop Jung**, Korea University Sejong Campus
 * “Chatbot-based Kiosk Interface and Menu Recommendation System,” funded by [Order Queen Co., Ltd.](http://www.orderqueen.co.kr/) (Feb 2022 – Apr 2022, 10 Mil KRW) (PI: Kang-Min Kim; Co-I: **O-Joun Lee**)
   * _In Korean_: 챗봇 기반 장애인용 키오스크 인터페이스 및 메뉴 추천 시스템, [오더퀸 주식회사](http://www.orderqueen.co.kr/)/산학과제
   * _Project Demo_: 
-  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video-red?style=flat-square&logo=YouTube)](https://youtu.be/n0gDwgyqzZY?list=PLm48VoFepFW2spWkk11lC2qYqHiCGGekK)
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%231-red?style=flat-square&logo=YouTube)](https://youtu.be/n0gDwgyqzZY?list=PLm48VoFepFW2spWkk11lC2qYqHiCGGekK)
 
 <!--
 ### Human Resources Development Projects
