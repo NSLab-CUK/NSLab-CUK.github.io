@@ -429,7 +429,7 @@ _Main Collaborator_: Prof. **Sungyeop Jung**, Korea University Sejong Campus
 * “Knowledge Graph Construction for Major Companion Animal Diseases,” funded by [Petobio Co., Ltd.](https://www.petobio.com/en) (Jul 2025 – Oct 2025, 15 Mil KRW) (PI: **O-Joun Lee**; Co-I: Kang-Min Kim)
   * _In Korean_: 반려동물 주요질환 지식그래프 구축, [주식회사 페토바이오](https://www.petobio.com/)/산학과제
   * _Project Demo_: 
-  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video-red?style=flat-square&logo=YouTube)](https://youtu.be/O_gmLmPHYrs)
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%231-red?style=flat-square&logo=YouTube)](https://youtu.be/O_gmLmPHYrs)
 * “Development of GPR Survey Result Analysis System - 2nd Year,” funded by [Movements Inc.](https://www.movements.kr/) (Mar 2025 – Nov 2025, 80 Mil KRW) (PI: **O-Joun Lee**)
   * _In Korean_: GPR 탐사 결과 분석 시스템 연구개발 - 2차년도, [주식회사 무브먼츠](https://www.movements.kr/)/산학과제
   * _Project Demo_: 
