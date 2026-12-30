@@ -379,12 +379,19 @@ _Main Collaborator_: Prof. **Sungyeop Jung**, Korea University Sejong Campus
 
 * “Graph Neural Network-Driven Small Molecule Immunotherapy for Selective Reprogramming of TNF Signaling,” supported by the Future Challenge Research Program through NRF of Korea and funded by MSIT of Korea (Sep 2026 – Aug 2031, 800 Mil KRW) (PI: Tae-Hwe Heo; Co-I: **O-Joun Lee**)
   * _In Korean_: TNF 신호 선택적 재구성을 위한 그래프신경망 기반 저분자 면역치료 전략, 과학기술정보통신부/한국연구재단(NRF)/**미래도전연구**/RS-2026-25564539
+  * _Project Demo_: 
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%231%20%28EN%29-red?style=flat-square&logo=YouTube)](https://youtu.be/FED4EXk6UyU)
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%231%20%28KR%29-red?style=flat-square&logo=YouTube)](https://youtu.be/_CFO8X10gKU)
 * “Investigating the Coexistence of Literary Movements through Transformer-Based Language Models,” supported by the Academic Research Professors Program (Type B) through NRF of Korea and funded by MOE of Korea (Jun 2026 – May 2027, 20 Mil KRW) (PI: Eun-Soon You)
   * _In Korean_: 트랜스포머 기반 언어 모델을 활용한 문학 사조 혼재 연구, 교육부/한국연구재단(NRF)/인문사회학술연구교수(B유형)/2026S1A5B5A17015739
 * “Graduate School for Global Regulatory Science Leaders in AI-based Drug Development,” supported by the Global Regulatory Science Leader Training Program -- AI-based Drug Development through KHIDI and funded by MFDS of Korea (Apr 2026 – Dec 2030, 3,325 Mil KRW) (PI: Han Chang Kang; Co-Is: **O-Joun Lee**, etc.)
   * _In Korean_: AI 신약개발 분야 글로벌 규제과학 리더양성 대학 운영, 식품의약품안전처/한국보건산업진흥원(KHIDI)/**글로벌 규제과학 리더양성 사업 -- AI 기반 신약개발 분야**/RS-2026-25523551
 * “Environment-Conditioned Multi-Molecule Causal Learning for Practical Candidate Material Screening and Design,” supported by the Outstanding Young Scientist Grants (Type A) through NRF of Korea and funded by MSIT of Korea (Mar 2026 – Feb 2029, 240 Mil KRW) (PI: **O-Joun Lee**)
   * _In Korean_: 환경 조건을 고려한 다중 분자 인과학습 기반 실용적 후보물질 스크리닝 및 설계 모델 개발, 과학기술정보통신부/한국연구재단(NRF)/**우수신진연구(유형A)**/RS-2026-25488766
+  * _Project Demo_: 
+  [![Hugging Face Spaces](https://img.shields.io/badge/Hugging%20Face-Demo-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/spaces/ojlee/CaMol)
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%231%20%28EN%29-red?style=flat-square&logo=YouTube)](https://youtu.be/FED4EXk6UyU)
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%231%20%28KR%29-red?style=flat-square&logo=YouTube)](https://youtu.be/_CFO8X10gKU)
 * “Multi-view Pre-training and Parameter-efficient Tuning for Structure-Preserving Molecular Graph Foundation Models,” supported by the Outstanding Young Scientist Grants (Seeds Grants) through NRF of Korea and funded by MSIT of Korea (Sep 2025 – Aug 2026, 80 Mil KRW) (PI: **O-Joun Lee**)
   * _In Korean_: 구조 식별력을 갖춘 분자 그래프 파운데이션 모델을 위한 다중 뷰 사전학습 및 파라미터 효율적 튜닝, 과학기술정보통신부/한국연구재단(NRF)/**우수신진연구(씨앗연구)**/RS-2025-24523038
 * “Development of Human Intrinsic AI through Unified Semantic Representation of Heterogeneous Multimodal Data,” supported by the Human‑Centric Next‑Generation Challenge‑Type AI Technology Development Program through IITP of Korea and funded by MSIT of Korea (Jul 2025 – Dec 2025, 115 Mil KRW) (PI: Sang-Woong Lee; Co-PIs: **O-Joun Lee**, Ick Hyun Um, and Jae-Keun Lee; Co-Is: Okran Jeong and Kang-Min Kim)
@@ -405,19 +412,28 @@ _Main Collaborator_: Prof. **Sungyeop Jung**, Korea University Sejong Campus
   * _In Korean_: 똑버스 이용·운행 데이터 분석을 통한 배차 및 운영 개선방안 연구, 경기도/경기도경제과학진흥원/앵커 지산학협력기술개발과제-[경기교통공사](https://www.gtrans.or.kr/web/index.do)
 * “Development of an Automated Veterinary Clinical Document Generation System Using Iterative Retrieval and a Multi-Agent Architecture,” supported by the Gyeonggi RISE Project and funded by MOE of Korea and Gyeonggi Province (Jun 2026 – Dec 2026, 30 Mil KRW), by cooperating with [Petobio Co., Ltd.](https://www.petobio.com/en) (PI: **O-Joun Lee**)
   * _In Korean_: 반복적 검색 및 다중 에이전트 구조를 활용한 수의료 임상 문서 작성 자동화 시스템 개발, 경기도/경기도경제과학진흥원/RISE 지산학협력기술개발과제-[주식회사 페토바이오](https://www.petobio.com/)/2026-ANCHOR-09-A02-021
-  * _Project Demo_: [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%231-red?style=flat-square&logo=YouTube)](https://youtu.be/lASkJRYXzIs) [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%232-red?style=flat-square&logo=YouTube)](https://youtu.be/WaW3VXmU0KQ)
+  * _Project Demo_: 
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%231-red?style=flat-square&logo=YouTube)](https://youtu.be/lASkJRYXzIs) 
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%232-red?style=flat-square&logo=YouTube)](https://youtu.be/WaW3VXmU0KQ)
 * “Development of GPR Survey Result Analysis System - 3rd Year,” funded by [Movements Inc.](https://www.movements.kr/) (Mar 2026 – Nov 2026, 80 Mil KRW) (PI: **O-Joun Lee**)
   * _In Korean_: GPR 탐사 결과 분석 시스템 연구개발 - 3차년도, [주식회사 무브먼츠](https://www.movements.kr/)/산학과제
-  * _Project Demo_: [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%232-red?style=flat-square&logo=YouTube)](https://youtu.be/bm18W7K5JBs) [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%233-red?style=flat-square&logo=YouTube)](https://youtu.be/hNDtRIsfr3g)
+  * _Project Demo_: 
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%232-red?style=flat-square&logo=YouTube)](https://youtu.be/bm18W7K5JBs) 
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%233-red?style=flat-square&logo=YouTube)](https://youtu.be/hNDtRIsfr3g)
 * “Constructing Veterinary Knowledge Graph and Developing GraphRAG-based LLM Services,” supported by the Gyeonggi RISE Project and funded by MOE of Korea and Gyeonggi Province (Sep 2025 – Jan 2026, 30 Mil KRW), by cooperating with [Petobio Co., Ltd.](https://www.petobio.com/en) (PI: **O-Joun Lee**)
   * _In Korean_: 수의료 지식그래프 구축을 통한 GraphRAG 기반 수의료 LLM 서비스 개발, 경기도/경기도경제과학진흥원/RISE 지산학협력기술개발과제-[주식회사 페토바이오](https://www.petobio.com/)
-  * _Project Demo_: [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%231-red?style=flat-square&logo=YouTube)](https://youtu.be/ocsC0aRTypg?list=PLm48VoFepFW2spWkk11lC2qYqHiCGGekK) [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%232-red?style=flat-square&logo=YouTube)](https://youtu.be/EVntY9QbaHI?list=PLm48VoFepFW2spWkk11lC2qYqHiCGGekK) [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%233-red?style=flat-square&logo=YouTube)](https://youtu.be/BR5d5Qm37DI?list=PLm48VoFepFW2spWkk11lC2qYqHiCGGekK)
+  * _Project Demo_: 
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%231-red?style=flat-square&logo=YouTube)](https://youtu.be/ocsC0aRTypg) 
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%232-red?style=flat-square&logo=YouTube)](https://youtu.be/EVntY9QbaHI) 
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%233-red?style=flat-square&logo=YouTube)](https://youtu.be/BR5d5Qm37DI)
 * “Knowledge Graph Construction for Major Companion Animal Diseases,” funded by [Petobio Co., Ltd.](https://www.petobio.com/en) (Jul 2025 – Oct 2025, 15 Mil KRW) (PI: **O-Joun Lee**; Co-I: Kang-Min Kim)
   * _In Korean_: 반려동물 주요질환 지식그래프 구축, [주식회사 페토바이오](https://www.petobio.com/)/산학과제
-  * _Project Demo_: [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video-red?style=flat-square&logo=YouTube)](https://youtu.be/O_gmLmPHYrs?list=PLm48VoFepFW2spWkk11lC2qYqHiCGGekK)
+  * _Project Demo_: 
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video-red?style=flat-square&logo=YouTube)](https://youtu.be/O_gmLmPHYrs)
 * “Development of GPR Survey Result Analysis System - 2nd Year,” funded by [Movements Inc.](https://www.movements.kr/) (Mar 2025 – Nov 2025, 80 Mil KRW) (PI: **O-Joun Lee**)
   * _In Korean_: GPR 탐사 결과 분석 시스템 연구개발 - 2차년도, [주식회사 무브먼츠](https://www.movements.kr/)/산학과제
-  * _Project Demo_: [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%231-red?style=flat-square&logo=YouTube)](https://youtu.be/69aQKUdVIJE)
+  * _Project Demo_: 
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video%20%231-red?style=flat-square&logo=YouTube)](https://youtu.be/69aQKUdVIJE)
 * “Knowledge Graph-based Cross-cultural Personalized Recommendation Solution for Korean Food/Cosmetic Products,” supported by NRF of Korea and funded by MOE of Korea (Apr 2024 – Nov 2024, 30 Mil KRW), by cooperating with [Shukran Korea Inc.](https://shukrankorea.com/) (PI: **O-Joun Lee**)
   * _In Korean_: 지식그래프 기반 한국 식품/화장품 글로벌 개인화 추천 솔루션, 교육부/한국연구재단(NRF)/LINC 3.0 산학공동기술개발과제-[주식회사 슈크란코리아](https://shukrankorea.com/)
 * “Development of AI-powered Algorithms to Build Smart Cart System,” funded by [Pixel Inc.](https://www.pixel-global.com/Home.html) (Jan 2024 – Dec 2024, 50 Mil KRW) (PI: Keunsoo Ko; Co-Is: **O-Joun Lee**, Kang-Min Kim, and Youjin Shin)
@@ -436,7 +452,8 @@ _Main Collaborator_: Prof. **Sungyeop Jung**, Korea University Sejong Campus
   * _In Korean_: 웨어러블 디바이스를 활용한 반려동물 행동 패턴 및 질병 진단 예측 모델 개발과 챗봇 기반 동물의학정보 제공 솔루션 개발, [주식회사 인투씨엔에스](https://www.intocns.com/)/산학과제
 * “Chatbot-based Kiosk Interface and Menu Recommendation System,” funded by [Order Queen Co., Ltd.](http://www.orderqueen.co.kr/) (Feb 2022 – Apr 2022, 10 Mil KRW) (PI: Kang-Min Kim; Co-I: **O-Joun Lee**)
   * _In Korean_: 챗봇 기반 장애인용 키오스크 인터페이스 및 메뉴 추천 시스템, [오더퀸 주식회사](http://www.orderqueen.co.kr/)/산학과제
-  * _Project Demo_: [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video-red?style=flat-square&logo=YouTube)](https://youtu.be/n0gDwgyqzZY?list=PLm48VoFepFW2spWkk11lC2qYqHiCGGekK)
+  * _Project Demo_: 
+  [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video-red?style=flat-square&logo=YouTube)](https://youtu.be/n0gDwgyqzZY?list=PLm48VoFepFW2spWkk11lC2qYqHiCGGekK)
 
 <!--
 ### Human Resources Development Projects
